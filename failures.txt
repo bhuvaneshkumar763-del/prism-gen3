@@ -1,0 +1,20 @@
+Test Case '-[PrismSimChecks.PrismSimChecks test1_turnOnTheExtension]' started.
+/Users/runner/work/prism-gen3/prism-gen3/tests/ios-sim/UITests/PrismSimChecks.swift:155: error: -[PrismSimChecks.PrismSimChecks test1_turnOnTheExtension] : Failed to determine hittability of "Prism" StaticText: Activation point invalid and no suggested hit points based on element frame
+Test Case '-[PrismSimChecks.PrismSimChecks test1_turnOnTheExtension]' failed (61.946 seconds).
+Test Case '-[PrismSimChecks.PrismSimChecks test2_chineseChapter]' started.
+Test Case '-[PrismSimChecks.PrismSimChecks test2_chineseChapter]' skipped (0.289 seconds).
+Test Case '-[PrismSimChecks.PrismSimChecks test3_longVietnameseChapter]' started.
+Test Case '-[PrismSimChecks.PrismSimChecks test3_longVietnameseChapter]' skipped (0.177 seconds).
+Test Case '-[PrismSimChecks.PrismSimChecks test4_bubblePanelAndFromPicker]' started.
+Test Case '-[PrismSimChecks.PrismSimChecks test4_bubblePanelAndFromPicker]' skipped (0.458 seconds).
+Test Case '-[PrismSimChecks.PrismSimChecks test5_selectToTranslate]' started.
+Test Case '-[PrismSimChecks.PrismSimChecks test5_selectToTranslate]' skipped (0.117 seconds).
+Test Case '-[PrismSimChecks.PrismSimChecks test6_sameOriginIframe]' started.
+Test Case '-[PrismSimChecks.PrismSimChecks test6_sameOriginIframe]' skipped (0.111 seconds).
+Test Case '-[PrismSimChecks.PrismSimChecks test7_popupAndSettingsScreens]' started.
+Test Case '-[PrismSimChecks.PrismSimChecks test7_popupAndSettingsScreens]' skipped (0.128 seconds).
+Test Case '-[PrismSimChecks.PrismSimChecks test8_liveSangtacvietBook]' started.
+Test Case '-[PrismSimChecks.PrismSimChecks test8_liveSangtacvietBook]' skipped (0.112 seconds).
+	 Executed 8 tests, with 7 tests skipped and 1 failure (0 unexpected) in 63.338 (63.347) seconds
+	 Executed 8 tests, with 7 tests skipped and 1 failure (0 unexpected) in 63.338 (63.349) seconds
+	 Executed 8 tests, with 7 tests skipped and 1 failure (0 unexpected) in 63.338 (63.351) seconds
